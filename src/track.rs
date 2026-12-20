@@ -127,7 +127,7 @@ impl TrackInfo {
             title: cleaned(self.title.as_deref()),
             artists: owned(&self.artists),
             album: album.and_then(|album| cleaned(album.title.as_deref())),
-            album_artists: album.map(|album| owned(&album.artists)).unwrap_or_default(),
+            album_artists: album.map_or_default(|album| owned(&album.artists)),
             year: album.and_then(|album| album.year),
             genre: album.and_then(|album| cleaned(album.genre.as_deref())),
             number: album.and_then(|album| {
