@@ -4,7 +4,7 @@ version = "0.3.0"
 edition = "2024"
 # Проверено на toolchain, а не выведено на глаз: на 1.90 не собирается
 # `Duration::from_mins`. Тот же номер стоит в матрице CI.
-rust-version = "1.100"
+rust-version = "1.91"
 authors = ["Lev Kudryashov <lev.kudryashov1994@gmail.com>"]
 license = "MIT"
 description = "Консольный загрузчик избранного из Яндекс Музыки"
